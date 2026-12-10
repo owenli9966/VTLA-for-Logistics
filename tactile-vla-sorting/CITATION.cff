@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the UniTouch paper it builds on."
+title: "tactile-vla-sorting"
+authors:
+  - family-names: Li
+    given-names: Bowen
+version: 0.2.0
+license: MIT
+references:
+  - type: article
+    title: "Binding Touch to Everything: Learning Unified Multimodal Tactile Representations"
+    authors:
+      - family-names: Yang
+        given-names: Fengyu
+      - family-names: Feng
+        given-names: Chao
+      - family-names: Chen
+        given-names: Ziyang
+      - family-names: Owens
+        given-names: Andrew
+      - family-names: Wong
+        given-names: Alex
+    journal: "CVPR"
+    year: 2024
+    notes: "arXiv:2401.18084 (full author list in the paper)"
